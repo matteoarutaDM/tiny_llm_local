@@ -1,0 +1,22 @@
+Enabling CRM and SFA Partner Features
+If you're an Administrator, you can enable the following features on the CRM subtab of the Enable Features page at
+Setup > Company > Setup Tasks > Enable Features (Administrator).
+Feature
+Description
+Partner Relationship Management
+Use records to manage your partners. Track the sales your partners bring in by associating
+partners with promotion codes or including partner codes in links to online forms.
+You must enable this feature to enable the Partner Access and Advanced Partner Access features.
+Partner Commissions/Royalties
+Create schedules that calculate commission for partners and pay commission when it is earned.
+Note:  Enabling this feature creates the system-generated Commissions Payable account.
+Multi-Partner Management
+Associate more than one partner with each sales transaction.
+Related Topics
+22/12/25, 12:10
+NetSuite Help Center
+https://nlcorp.app.netsuite.com/app/help/helpcenter.nl?fid=article_1114073437.html
+1/1
+
+---------------------------------------- [FINE PAGINA 1] ----------------------------------------
+

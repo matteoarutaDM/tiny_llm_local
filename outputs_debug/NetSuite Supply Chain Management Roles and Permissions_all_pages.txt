@@ -1,0 +1,86 @@
+Supply Chain Management Roles and Permissions
+Administrators can create or customize roles for the Supply Chain Management SuiteApp. For more
+information, see Assigning Roles to an Employee and Customizing or Creating NetSuite Roles.
+By default, these roles have full permissions to the Supply Chain Management SuiteApp's reports:
+Accountant
+Accountant (Reviewer)
+Bookkeeper
+CEO
+CFO
+Sales Vice President
+Warehouse Manager
+Other roles for Supply Chain Management require CRM groups permission to generate the Manufacturing
+Dispatch List and Manufacturing Traveler reports.
+To grant the CRM groups permission to custom roles:
+1. Go to Setup > Users/Roles > User Management > Manage Roles.
+2. Click Edit next to the role that you want to grant permission to generate reports.
+3. On the Permissions subtab, go the Lists subtab.
+4. From the Permission list, select CRM Groups.
+5. In the Level column, select View.
+6. Click Add, and then click Save.
+The following table shows the different navigation to view specific pages using different roles:
+Page
+Role
+Navigation
+Supply Chain Management
+Administrator
+Transaction > Management > Supply Chain Management
+Warehouse Manager
+Inventory > Other > Supply Chain Management
+CEO, CFO, Accountant, and Accountant
+(Reviewer)
+Financial > Other > Supply Chain Management
+Inventory Count
+Administrator
+Transaction > Inventory > Print Inventory Count Sheet
+Warehouse Manager
+Inventory > Inventory > Print Inventory Count Sheet
+CEO and CFO
+Financial > Adjustments > Print Inventory Count Sheet
+Accountant and Accountant (Reviewer)
+Financial > Inventory > Print Inventory Count Sheet
+Manufacturing Dispatch List
+Administrator
+Transaction > Manufacturing > Print Dispatch List
+Warehouse Manager
+Inventory > Manufacturing > Print Dispatch List
+CEO, CFO, Accountant, and Accountant
+(Reviewer)
+Financial > Manufacturing > Print Dispatch List
+Manufacturing Traveler
+Administrator
+Transaction > Manufacturing > Print Traveler
+Warehouse Manager
+Inventory > Manufacturing > Print Traveler
+CEO, CFO, Accountant, and Accountant
+(Reviewer)
+Financial > Manufacturing > Print Traveler
+Daily Shipment Detail Report
+Administrator
+Transaction > Management > Supply Chain Management >
+Daily Shipment Detail
+22/12/25, 12:57
+NetSuite Help Center
+https://11479989-sb1.app.netsuite.com/app/help/helpcenter.nl?fid=bridgehead_3836204551.html
+1/2
+
+---------------------------------------- [FINE PAGINA 1] ----------------------------------------
+
+Page
+Role
+Navigation
+Warehouse Manager
+Inventory > Other > Print Supply Chain Forms > Daily
+Shipment Detail
+CEO, CFO, Accountant, and Accountant
+(Reviewer)
+Financial > Other > Print Supply Chain Forms > Daily
+Shipment Detail
+Related Topics
+22/12/25, 12:57
+NetSuite Help Center
+https://11479989-sb1.app.netsuite.com/app/help/helpcenter.nl?fid=bridgehead_3836204551.html
+2/2
+
+---------------------------------------- [FINE PAGINA 2] ----------------------------------------
+

@@ -1,0 +1,16 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+virtualenv/
+*.venv/
+tiny_llm/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# PDF files
+*.pdf
+*.PDF

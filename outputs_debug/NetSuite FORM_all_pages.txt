@@ -1,0 +1,36 @@
+To Set a Default Form for Roles
+1. Go to Setup > Users/Roles > User Management > Manage Roles.
+2. Click Customize next to the role you want to set a form for.
+3. Enter a name for your custom role.
+4. Click the Forms subtab.
+5. Click the section you want to set default forms for.
+Transaction – Set default forms for transactions such as cash refunds, cash sales, invoices, and
+sales orders.
+Entity – Set default forms for the records you keep for people and companies in NetSuite, such
+as employees and customers.
+CRM – Set default forms for CRM-related activities and records such as campaigns, cases, events,
+and tasks
+Time – Set default forms for time entries.
+Item – Set default forms for item records.
+Other Record – Set default forms for other types of records, such as competitor records.
+6. In the Enabled column, clear any boxes for forms this role should not have access to. (not available for
+Customer Center roles)
+If you disable all forms for a record or transaction type, users with this role will use the standard form.
+7. Check the box in the Preferred column next to any form that should be the default for this role.
+Note:  Be aware of the following about marking a transaction or CRM form Preferred for Customer Center
+roles: External forms, meaning forms with names appended with (External), can be marked Preferred for
+Customer Center roles, but not for other roles. Forms that are not external cannot be marked as Preferred for
+Customer Center roles, so they are not listed on the Forms tab of Customer Center role records.
+8. To have this form to be the only form available to this role, check the box in the Restricted column.
+9. Click Save.
+If you set default forms and do not make the defaults restricted, your users can still change the form they use
+when they are entering transactions or records.
+After you have set default forms, you need to assign your customized roles to your employees. You can assign
+roles on the Access subtab of employee records.
+22/12/25, 12:55
+NetSuite Help Center
+https://11479989-sb1.app.netsuite.com/app/help/helpcenter.nl?fid=procedure_n290232.html
+1/1
+
+---------------------------------------- [FINE PAGINA 1] ----------------------------------------
+

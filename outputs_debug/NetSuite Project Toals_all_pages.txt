@@ -1,0 +1,65 @@
+Including CRM Tasks in Project Totals
+Warning
+This feature is not currently available in your account. To upgrade, contact your
+Administrator.
+CRM tasks are "to do" activities that need to be completed. Each CRM task has its own record to track what
+needs to be done and who’s responsible. You can assign CRM tasks to an employee, partner, or vendor.
+CRM tasks can be associated with a project, but aren't considered part of the project's cost and time data
+unless they're explicitly included by checking the Include CRM Tasks in Project Totals box. CRM tasks
+associated with a project don't show up in the project schedule.
+The Include CRM Tasks in Project Totals box on project records allows CRM tasks to contribute to the costs,
+work, and actual work for a project. This box helps accommodate existing, open projects which depend on
+CRM task records created prior to the 2008.2 release.
+Important:  When you enable the Include CRM Tasks in Project Totals preference on a project, remember that task
+hierarchies only work within one task type. A CRM task can only be a parent or child of another CRM task. Project tasks
+and CRM tasks can’t be parents or children of each other.
+Note:  After the 2008.2 release, it is best to use project task records for costs, work, and actual work.
+You must customize project forms to show the Include CRM Tasks in Project Totals box.
+To customize a project form to use CRM tasks:
+1. Go to Lists > Relationships > Projects and click Edit next to the project.
+2. On the project form, click Customize.
+3. Enter a name for the form.
+4. Click the Fields subtab.
+5. Click the Info subtab.
+6. Check the Show box next to Include CRM Tasks in Job Totals.
+7. Complete other fields on the form as needed.
+8. Click Save.
+Be sure to use this form for all projects that need to include CRM tasks. When you use the customized form to
+create a project record, you can check the Include CRM Tasks in Project Totals box.
+Important:  If you have enabled the Gross Profit feature and Include CRM Tasks in Job Totals is also enabled, then the
+gross profit values will be inaccurate on the Financial subtab of the project record and on the sales order. This is because
+CRM tasks don't have prices associated with them. Only cost and time data is sourced from CRM tasks so the gross profit
+shown will be less than the real amount.
+Using Saved Searches for Project Tasks and CRM Tasks
+You can create saved searches to review combined data from project tasks and CRM tasks. Select the Project
+Task and CRM Task search type when defining the search parameters.
+Other search types available for project information are Project, Project Task, and Task. For information about
+how to create a saved search, see Defining a Saved Search.
+22/12/25, 12:49
+NetSuite Help Center
+https://11479989-sb1.app.netsuite.com/app/help/helpcenter.nl?fid=section_n1201405.html
+1/2
+
+---------------------------------------- [FINE PAGINA 1] ----------------------------------------
+
+You can create saved searches to provide project information to help you manage your projects and
+resources. If you want to view project data by employee across projects or project tasks, create a saved search
+that joins project task records to project task assignment records and select the fields to filter out the data you
+are looking for.
+Additional data for project task assignment records aren't exposed in the application at the resource level but
+are available for search. This includes Actual Work and Estimated Work Baseline. These fields provide useful
+information for creating advanced searches for resource exposure and profitability by resource.
+For example, you can create saved searches for:
+Actual hours worked per resource for a specific task
+Estimated work, estimated work baseline, and actual work performed by resource
+Unit cost, unit price, estimated revenue, and gross profit by project or by resource
+For a list of the project related record types available for creating advanced searches that join fields from
+different records, see Related Records Fields Available for Advanced Searches.
+Related Topics
+22/12/25, 12:49
+NetSuite Help Center
+https://11479989-sb1.app.netsuite.com/app/help/helpcenter.nl?fid=section_n1201405.html
+2/2
+
+---------------------------------------- [FINE PAGINA 2] ----------------------------------------
+

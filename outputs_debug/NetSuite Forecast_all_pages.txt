@@ -1,0 +1,63 @@
+Saving Sales Manager Forecasts
+ 
+Managers can use the Manager Forecast Editor to:
+view the calculated forecast for your team
+enter and save an override forecast amount for your team
+view the saved forecast amounts for each rep on your team
+enter new override amounts for individual sales reps on your team
+view a rep's sales forecast in detail
+Managers enter override forecast amounts to account for deals that haven't been entered as transactions yet.
+Managers can use the forecast override to adjust a sales rep's forecast based on each rep's previous success at
+predicting their sales.
+When managers override a forecast amount entered by a sales rep, this override amount shows when the
+sales rep views forecast reports and KPIs.
+However, override amounts entered for the whole sales team don't show up on the reports and KPIs viewed
+by sales reps.
+If you use NetSuite OneWorld, you can save one forecast per sales manager for each subsidiary. For example,
+if your company has three subsidiaries, a sales manager could save a different forecast for each of these
+subsidiaries.
+If you use the Alternate Sales Amount (ASA) feature, you can track one forecast based on sales amounts and
+another forecast based on ASA. For more information, see Alternate Sales Amounts.
+Any changes you make to a sales team's forecast updates the forecast amounts on forecast reports. For more
+information about forecast reports, see Forecast Reports.
+To edit the forecast for a sales team:
+1. Go to Transactions > Quota/Forecast > Edit Sales Rep Forecast.
+2. If you use NetSuite OneWorld, select the subsidiary for this forecast.
+If you select a parent subsidiary, this forecast represents the forecast for this subsidiary and all of its
+child subsidiaries. You can save only one forecast for a sales team per subsidiary.
+3. Select the manager of the team whose forecast you want to edit and save.
+4. Select the start date of the period you want to view the forecast for.
+5. Check the Alt.Sales box if this is an alternate sales amount (ASA) forecast.
+For more information, see Alternate Sales Amounts.
+The team's quota appears in the Quota field. You can establish team quotas at Transactions >
+Quota/Forecast > Establish Quotas.
+The Calculated and Override forecast amounts for the team are shown. The calculated forecast for the
+team is the sum of the override forecasts of each sales rep.
+If you use the Advanced Forecasting feature, you can see forecast amounts in each forecast category.
+6. You can enter override amounts on this forecast.
+Override amounts appear on forecast reports in addition to the forecast calculated. The calculated
+forecast appears by default as the Override forecast until you enter an override forecast.
+7. At any time, you can click Restore Calculated to change the Override forecast to match the calculated
+forecast amount.
+On the Forecasts subtab, you can see all the sales reps on the team with their override amounts.
+You can enter an override forecast amount for any rep on the team.
+The override amounts you enter update the override amounts for the team.
+8. Click Save.
+22/12/25, 12:37
+NetSuite Help Center
+https://11479989-sb1.app.netsuite.com/app/help/helpcenter.nl?fid=section_N1048767.html
+1/2
+
+---------------------------------------- [FINE PAGINA 1] ----------------------------------------
+
+After you save a manager forecast, your forecast reports show the updated amounts.
+You can edit a saved manager forecast. Go to Transactions > Quota/Forecast > Edit Sales Manager Forecast.
+Click Edit next to the forecast.
+Related Topics
+22/12/25, 12:37
+NetSuite Help Center
+https://11479989-sb1.app.netsuite.com/app/help/helpcenter.nl?fid=section_N1048767.html
+2/2
+
+---------------------------------------- [FINE PAGINA 2] ----------------------------------------
+

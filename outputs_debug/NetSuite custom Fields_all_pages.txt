@@ -1,0 +1,53 @@
+Creating Custom CRM Fields
+Custom CRM fields help you gather business-specific information in your CRM records.
+These records include:
+task records
+phone call records
+campaign records
+case records
+solution records
+event records
+issue records
+To create or modify custom CRM fields:
+1. Go to Customization > Lists, Records, & Fields > CRM Fields (Administrator).
+2. On the Custom CRM Fields page, custom fields are listed with details about each field and the records it's
+applied to.
+3. Choose an option:
+To edit a custom CRM field, click its name in the Description column and modify the definition as
+needed.
+To add a new custom CRM field, click New.
+For more information, see Creating a Custom Field.
+4. Complete fields on the Custom CRM Field page as needed, and then click Save.
+Note:  Custom CRM fields can be indexed for global search. To include a custom field in global searches, check the Global
+Search box on its record. You can't index a custom field for global search if None is selected for any Level for Search/Reporting
+option on the Access subtab of the custom field record. For more information, see Creating a Custom Field and Including Custom
+Fields in Global Search.
+You can use SuiteCloud Development Framework (SDF) to manage custom CRM fields as part of file-based
+customization projects. For information about SDF, see SuiteCloud Development Framework. You can use the Copy to
+Account feature to copy an individual custom CRM field to another of your accounts. Each custom CRM field page has
+a clickable Copy to Account option in the upper right corner. For information about Copy to Account, see Copy to
+Account.
+Here is an example of a custom CRM field.
+22/12/25, 12:12
+NetSuite Help Center
+https://nlcorp.app.netsuite.com/app/help/helpcenter.nl?fid=section_n2827328.html
+1/3
+
+---------------------------------------- [FINE PAGINA 1] ----------------------------------------
+
+When the custom CRM field is included on a form, it could look like this example.
+22/12/25, 12:12
+NetSuite Help Center
+https://nlcorp.app.netsuite.com/app/help/helpcenter.nl?fid=section_n2827328.html
+2/3
+
+---------------------------------------- [FINE PAGINA 2] ----------------------------------------
+
+Related Topics
+22/12/25, 12:12
+NetSuite Help Center
+https://nlcorp.app.netsuite.com/app/help/helpcenter.nl?fid=section_n2827328.html
+3/3
+
+---------------------------------------- [FINE PAGINA 3] ----------------------------------------
+

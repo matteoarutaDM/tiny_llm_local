@@ -1,0 +1,31 @@
+Enabling CRM and SFA Sales Features
+If you're an Administrator, you can enable the following features on the CRM subtab of the Enable Features page at
+Setup > Company > Setup Tasks > Enable Features (Administrator).
+Feature
+Description
+Opportunities
+Create opportunity records you can use to track sales opportunities.
+Note:  Enabling this feature creates the system-generated Opportunities account.
+Lead Conversion
+Convert leads to prospects, contacts, opportunities, and tasks.
+Before you begin using the Lead Conversion feature, you should do the following:
+Set the Default Lead Type preference to Individual at Setup > Company > Preferences > General
+Preferences (Administrator).
+Set the Preferred Lead Form preference to Standard Lead Form at Setup > Sales > Preferences > Sales
+Preferences (Administrator).
+Advanced Forecasting
+Manage your sales forecast as three different amounts—worst case, most likely, and upside.
+Team Selling
+Assign sales teams to transactions and customers.
+Team Selling lets you calculate split commission for multiple sales representatives on a transaction.
+Historical Metrics
+Track historical pipeline and forecast KPIs for the company and for each representative.
+Historical forecast and pipeline amounts can be used for comparison KPIs.
+Related Topics
+22/12/25, 12:07
+NetSuite Help Center
+https://nlcorp.app.netsuite.com/app/help/helpcenter.nl?fid=article_1114073115.html
+1/1
+
+---------------------------------------- [FINE PAGINA 1] ----------------------------------------
+

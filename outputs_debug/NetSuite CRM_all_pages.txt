@@ -1,0 +1,57 @@
+Customer Relationship Management (CRM)
+This release note was updated November 24, 2025.
+NetSuite 2025.2 includes the following enhancements to CRM features:
+Enhanced Customer 360 Metrics and Data Visibility
+Security Enhancements in Case Management
+Marketing Campaign Email Address Validation Enhancement
+Enhanced Customer 360 Metrics and Data Visibility
+As of 25.2, Customer 360 continues to evolve with new features that improve visibility and access to customer
+data across various touchpoints.
+Key Enhancements:
+Opportunities and Estimates: Four key metrics — Projected Total, Weighted Total, Opportunities Won,
+and Estimates Converted — now include direct links to workbooks. These links provide a deeper view of
+data.
+Orders and Returns : The metrics— Orders in the Year, Returns in the Year, In Progress Orders, and
+Average Order Value— have been enhanced with links to corresponding workbooks, providing a deeper
+view of data.
+Receivables: The metrics— Open Invoices, Overdue Invoices, and Available Credit Memos— now
+feature links to customer-specific workbooks, providing a deeper view of data.
+New Activity: An Activity tab has been added to expand on the Recent Activities shown on the
+Overview page. This new tab provides a comprehensive list of all customer activities and transactions
+such as Sales Order invoices, Credit Memo, Return Authorization, etc.
+The See Customer History link now directs you to the Activity tab instead of the workbook.
+These additions help to access detailed data and support more informed decision-making across
+departments.
+Security Enhancements in Case Management
+The External Case Response Page is a web page that shows information about a support case to users who
+don’t have NetSuite accounts – like your customers or other relevant stakeholders. External users can edit
+case information through the page, and their access is provided through time-limited links sent by email with
+each case update.
+As of NetSuite 2025.2, the External Case Response Page includes multiple security enhancements:
+Users with the Administrator role now have the option to immediately disable any active link to the
+External Case Response Page using the Disable link button on the associated support case record.
+Active links expire if the contents of the Email(s) field on the associated support case record are
+changed.
+By default, each link is valid for a time-limited period only. You can adjust the validity period on the
+External Link Validity Period (in Weeks) preference in Support Preferences.
+Note:  When an active link expires, external users are automatically prompted to generate a new link the next time
+they try to access the page.
+As part of the security improvements, the behavior to grab a case has also been updated. It is no longer
+possible to right-click or Ctrl-click the Grab link to open the case in a new tab or window.
+Marketing Campaign Email Address Validation Enhancement
+22/12/25, 12:47
+NetSuite Help Center
+https://11479989-sb1.app.netsuite.com/app/help/helpcenter.nl?fid=section_n3945914.html
+1/2
+
+---------------------------------------- [FINE PAGINA 1] ----------------------------------------
+
+When validating your campaign email address, you can now click Send New Code to send a new authorization
+code if the original has expired. An authorization code is valid for 24 hours. For more information, see Creating
+22/12/25, 12:47
+NetSuite Help Center
+https://11479989-sb1.app.netsuite.com/app/help/helpcenter.nl?fid=section_n3945914.html
+2/2
+
+---------------------------------------- [FINE PAGINA 2] ----------------------------------------
+
