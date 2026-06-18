@@ -14,3 +14,121 @@ __pycache__/
 # PDF files
 *.pdf
 *.PDF
+
+# Generated mobile assets
+mobile_assets/
+
+# Local model binaries
+*.gguf
+*.bin
+*.safetensors
+*.onnx
+
+
+# -----------------
+# Python
+# -----------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+virtualenv/
+
+# Environment variables / secrets
+.env
+.env.*
+*.env
+
+# -----------------
+# IDE
+# -----------------
+.idea/
+.vscode/
+*.iml
+
+# -----------------
+# OS files
+# -----------------
+.DS_Store
+Thumbs.db
+
+# -----------------
+# Logs
+# -----------------
+*.log
+
+# -----------------
+# Build artifacts
+# -----------------
+build/
+dist/
+out/
+target/
+bin/
+obj/
+
+# -----------------
+# Android
+# -----------------
+.gradle/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+
+# APK / AAB
+*.apk
+*.aab
+
+# -----------------
+# CMake / C++
+# -----------------
+CMakeFiles/
+CMakeCache.txt
+cmake-build-*/
+compile_commands.json
+
+# -----------------
+# Documents
+# -----------------
+*.pdf
+*.doc
+*.docx
+*.ppt
+*.pptx
+
+# -----------------
+# Models
+# -----------------
+*.gguf
+*.ggml
+*.bin
+*.safetensors
+*.ckpt
+*.pth
+*.pt
+models/
+
+# -----------------
+# Llama.cpp
+# -----------------
+mobile_ondevice_android/third_party/llama.cpp/
+
+# -----------------
+# Temporary
+# -----------------
+tmp/
+temp/
+.cache/
